@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+
+# Large data files (DON'T UPLOAD TO GITHUB)
+data/raw/**/*.mp3
+data/Preprocessed/**/*.npy
+*.pth
+*.h5
+*.pkl
+
+# Keep folder structure
+!data/raw/.gitkeep
+!data/Preprocessed/.gitkeep
+!models/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Results (optional - you might want to upload these)
+# results/figures/*.png
+
+# Logs
+*.log
+logs/
+
