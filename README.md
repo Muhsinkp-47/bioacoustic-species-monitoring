@@ -306,12 +306,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Your Name**  
 Final Year B.Sc. Statistics Student | Aspiring Data Scientist
 
-- 📧 Email: your.email@example.com
-- 💼 LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-- 🐙 GitHub: [@yourusername](https://github.com/yourusername)
-- 🌐 Portfolio: [yourportfolio.com](https://yourportfolio.com)
-
-**Project Link:** [https://github.com/yourusername/bioacoustic-species-monitoring](https://github.com/yourusername/bioacoustic-species-monitoring)
+- 📧 Email: muhsinkpmathath@gmail.com
+- 💼 LinkedIn: 
+- 🐙 GitHub:https://github.com/Muhsinkp-47
+  
 
 ---
 
